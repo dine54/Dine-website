@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="om">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dine Website</title>
+<style>
+:root{--navy:#071b43;--blue:#087cf0;--cyan:#21b8f4;--gold:#ffc629;--ink:#102044;--pale:#f3f7ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--pale)}
+header{background:var(--navy);color:white;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:800;color:white}.logo span{color:var(--cyan)}.tag{font-size:12px;color:#d7e7ff;margin-top:3px}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,#071b43,#073b8c 60%,#087cf0);color:white;padding:64px 5%;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:28px;min-height:390px}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:0 0 18px}.hero h1 span{color:var(--cyan)}.hero p{font-size:18px;line-height:1.6;max-width:620px;color:#e5efff}
+.hero-art{font-size:100px;text-align:center;filter:drop-shadow(0 12px 14px #00123c)}.btn{display:inline-block;background:var(--gold);color:#071b43;text-decoration:none;font-weight:bold;padding:13px 20px;border-radius:30px;margin-top:10px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:28px 5%}.feature,.card{background:white;border:1px solid #dce6fb;border-radius:18px;padding:22px;box-shadow:0 5px 18px #0b2b6510}.feature strong{display:block;font-size:18px;margin:8px 0}.feature .emoji{font-size:30px}
+section.content{padding:30px 5%}h2{font-size:30px;margin:0 0 18px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card h3{margin:10px 0}.card p{line-height:1.55;color:#52617b}.card .emoji{font-size:36px}
+.about{background:#e7f0ff;border-radius:20px;padding:28px;line-height:1.7}footer{background:var(--navy);color:white;text-align:center;padding:24px;margin-top:30px}footer span{color:var(--gold)}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:42px 5%;text-align:center}.hero-art{font-size:72px}.features,.cards{grid-template-columns:1fr}header{justify-content:center;text-align:center}nav{justify-content:center}}
+</style>
+</head>
+<body>
+<header><div><div class="logo">Dine <span>Website</span></div><div class="tag">Barnoota • Teknoloji • Odeeffannoo</div></div><nav><a href="#mana">Mana</a><a href="#keenya">Waa'ee Keenya</a><a href="#tajaajila">Tajaajiloota</a><a href="#barnoota">Barnoota</a><a href="#qunnamtii">Nu Qunnamaa</a></nav></header>
+<main>
+<section class="hero" id="mana"><div><h1>Yaada kee<br><span>dhugoomsi!</span></h1><p>Baga gara Dine Website dhuftan! Barnoota, odeeffannoo faayidaa qabu, fi teknoolojii haaraa waliin baradhu. Jalqaba kee har'a godhi.</p><a class="btn" href="#tajaajila">Jalqabi →</a></div><div class="hero-art" aria-label="Laptop and learning">💻📚✨</div></section>
+<section class="features"><div class="feature"><div class="emoji">📘</div><strong>Barnoota Haaraa</strong><div>Baradhu, shaakali, beekumsa kee guddisi.</div></div><div class="feature"><div class="emoji">💡</div><strong>Yaada Faayidaa Qabu</strong><div>Odeeffannoo fi yaada hojii kee gargaaru argadhu.</div></div><div class="feature"><div class="emoji">🌱</div><strong>Guddina</strong><div>Suuta suutaan dandeettii fi kaayyoo kee ijaari.</div></div></section>
+<section class="content" id="tajaajila"><h2>Tajaajiloota Keenya</h2><div class="cards"><article class="card"><div class="emoji">🎓</div><h3>Barnoota</h3><p>Barnoota salphaa, qormaata shaakalaa, fi gorsa barachuu.</p></article><article class="card" id="barnoota"><div class="emoji">📰</div><h3>Odeeffannoo</h3><p>Teknoolojii, website, fi odeeffannoo haaraa irratti hubannoo argadhu.</p></article><article class="card"><div class="emoji">🚀</div><h3>Carraa Galii</h3><p>Website irraa galii argachuun maal akka gaafatu baradhu. Galiin garuu mirkanaa'aa miti.</p></article></div></section>
+<section class="content" id="keenya"><div class="about"><h2>Waa'ee Dine Website</h2>Dine Website bakka barnoota, odeeffannoo, fi yaada kalaqaa qoodnu dha. Kaayyoon keenya namoota jalqaba irraa barachuu barbaadan gargaaruu fi karaa dijitaalaa dandeettii isaanii guddisuu dha.</div></section>
+<section class="content" id="qunnamtii"><h2>Nu Qunnamaa</h2><div class="card"><p>Gaaffii ykn yaada qabdaa? Ergaa kee gara fuulduraatti asitti dabaluun ni danda'ama.</p><p><strong>Email:</strong> email kee asitti galchi</p></div></section>
+</main><footer>© 2026 <span>Dine Website</span> — Baradhu, kalaqi, guddadhu! 💙</footer>
+</body></html>
